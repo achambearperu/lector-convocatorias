@@ -1,0 +1,514 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-05T13:30:02.320Z",
+ "lista_leida": true,
+ "captcha": null,
+ "convocatorias": [
+  {
+   "id": "2182",
+   "unidad": "GERENCIA GENERAL",
+   "distrito": "DISTRITO FISCAL DE LIMA NOROESTE",
+   "regimen": "CAS",
+   "codigo": "CONVOCATORIA CAS N° 205 - 2026",
+   "descripcion": "CONTRATACION ADMINISTRATIVA DE SERVICIOS DE OCHO (08) PERSONAS PARA EL DISTRITO FISCAL DE LIMA NOROESTE",
+   "publicacion": "2026-12-04",
+   "inicio": "2026-12-15 08:00",
+   "fin": "2026-12-15 16:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Comunicado",
+     "titulo": "CUADRO DE DISTRIBUCION DE PLAZAS CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31783"
+    },
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFILES DEL PUESTO CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31782"
+    },
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31781"
+    },
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Comunicado",
+     "titulo": "BASES DEL CONCURSO CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31780"
+    },
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXOS DEL 01 AL 06 CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31779"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31783",
+    "archivo": "pdf/2182.pdf",
+    "titulo": "CUADRO DE DISTRIBUCION DE PLAZAS CAS 205-2026"
+   },
+   "revisado_en": "2026-12-04T23:30:23.183Z"
+  },
+  {
+   "id": "2179",
+   "unidad": "GERENCIA ADMINISTRATIVA DE AMAZONAS",
+   "distrito": "DISTRITO FISCAL DE AMAZONAS",
+   "regimen": "DL.728 (Suplencia)",
+   "codigo": "CONCURSO PÚBLICO DE MÉRITOS 728 N° 66 - 2026",
+   "descripcion": "CONTRATACIÓN DE DOS (02) PERSONAS PARA EL DISTRITO FISCAL DE AMAZONAS , BAJO LOS ALCANCES DEL RÉGIMEN DEL DECRETO LEGISLATIVO N° 728",
+   "publicacion": "2026-12-02",
+   "inicio": "2026-12-18 08:00",
+   "fin": "2026-12-18 17:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXOS A PRESENTAR",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31691"
+    },
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31690"
+    },
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFIL DEL PUESTO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31689"
+    },
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31688"
+    },
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "BASES DEL PROCESO DE SELECCIÓN",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31687"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31688",
+    "archivo": "pdf/2179.pdf",
+    "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS"
+   },
+   "revisado_en": "2026-12-03T11:30:23.873Z"
+  },
+  {
+   "id": "2160",
+   "unidad": "GERENCIA ADMINISTRATIVA DE AMAZONAS",
+   "distrito": "DISTRITO FISCAL DE AMAZONAS",
+   "regimen": "DL.728 (Plazo indeterminado)",
+   "codigo": "CONCURSO PÚBLICO DE MÉRITOS 728 N° 59 - 2026",
+   "descripcion": "CONTRATACIÓN DE UNA (01) PERSONA PARA EL DISTRITO FISCAL DE AMAZONAS , BAJO LOS ALCANCES DEL RÉGIMEN DEL DECRETO LEGISLATIVO N° 728",
+   "publicacion": "2026-11-30",
+   "inicio": "2026-12-16 08:00",
+   "fin": "2026-12-16 17:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31540"
+    },
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFIL DEL PUESTO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31539"
+    },
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31538"
+    },
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "BASES DEL PROCESO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31537"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31538",
+    "archivo": "pdf/2160.pdf",
+    "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS"
+   },
+   "revisado_en": "2026-11-30T15:30:23.877Z"
+  },
+  {
+   "id": "2178",
+   "unidad": "GERENCIA GENERAL",
+   "distrito": "DISTRITO FISCAL DE ICA",
+   "regimen": "CAS",
+   "codigo": "CONVOCATORIA CAS N° 202 - 2026",
+   "descripcion": "CONVOCATORIA CAS N° 202-2026-MP-FN-PJFSICA-DISTRITO FISCAL DE ICA/ PLAZO DETERMINADO CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS DE DOS (02) PERSONAS BAJO EL REGIMEN LABORAL DEL DECRETO LEGISLATIVO N° 1057, PARA EL DISTRITO FISCAL DE ICA",
+   "publicacion": "2026-11-30",
+   "inicio": "2026-12-16 08:00",
+   "fin": "2026-12-16 16:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFIL DEL PUESTO AFF",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31567"
+    },
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFILES DE PUESTO PERITO INGENIERO CIVIL",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31566"
+    },
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXOS DEL 01 AL 06",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31565"
+    },
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "BASES DEL PROCESO DE SELECCION CAS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31564"
+    },
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "CUADRO DE DISTRIBUCION DE PLAZAS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31563"
+    },
+    {
+     "fecha": "2026-11-30",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE LA CONVOCATORIA",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31562"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31563",
+    "archivo": "pdf/2178.pdf",
+    "titulo": "CUADRO DE DISTRIBUCION DE PLAZAS"
+   },
+   "revisado_en": "2026-11-30T21:30:23.315Z"
+  },
+  {
+   "id": "2177",
+   "unidad": "GERENCIA GENERAL",
+   "distrito": "DISTRITO FISCAL DE HUANCAVELICA",
+   "regimen": "CAS",
+   "codigo": "CONVOCATORIA CAS N° 201 - 2026",
+   "descripcion": "CONTRATACION ADMINISTRATIVA DE SERVICIOS DE UN (01) PUESTO PARA EL DF HUANCAVELICA",
+   "publicacion": "2026-11-27",
+   "inicio": "2026-12-15 08:00",
+   "fin": "2026-12-15 16:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-11-27",
+     "tipo": "Comunicado",
+     "titulo": "ANEXOS DEL 1 AL 6",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31519"
+    },
+    {
+     "fecha": "2026-11-27",
+     "tipo": "Comunicado",
+     "titulo": "PERFIL DE PUESTO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31518"
+    },
+    {
+     "fecha": "2026-11-27",
+     "tipo": "Comunicado",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31516"
+    },
+    {
+     "fecha": "2026-11-27",
+     "tipo": "Comunicado",
+     "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31515"
+    },
+    {
+     "fecha": "2026-11-27",
+     "tipo": "Comunicado",
+     "titulo": "BASES DEL PROCESO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31514"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31515",
+    "archivo": "pdf/2177.pdf",
+    "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS"
+   },
+   "revisado_en": "2026-11-27T21:30:23.433Z"
+  },
+  {
+   "id": "2129",
+   "unidad": "GERENCIA GENERAL",
+   "distrito": "DISTRITO FISCAL DE APURIMAC",
+   "regimen": "CAS",
+   "codigo": "CONVOCATORIA CAS N° 165 - 2026",
+   "descripcion": "CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS DE DOS (02) PERSONAS PARA EL DISTRITO FISCAL DE APURÍMAC-SUPLENCIA",
+   "publicacion": "2026-11-25",
+   "inicio": "2026-12-11 00:00",
+   "fin": "2026-12-11 00:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "AFF-01",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31480"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "AFF-02",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31479"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXOS DEL 1 AL 6",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31478"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31477"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31476"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "BASES DEL CONCURSO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31471"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31476",
+    "archivo": "pdf/2129.pdf",
+    "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS"
+   },
+   "revisado_en": "2026-11-26T15:24:38.253Z"
+  },
+  {
+   "id": "2163",
+   "unidad": "GERENCIA GENERAL",
+   "distrito": "DISTRITO FISCAL DE LA SELVA CENTRAL",
+   "regimen": "DL.728 (Suplencia)",
+   "codigo": "CONCURSO PÚBLICO DE MÉRITOS 728 N° 63 - 2026",
+   "descripcion": "CPMS N° 063-2026 D.F. SELVA CENTRAL",
+   "publicacion": "2026-11-25",
+   "inicio": "2026-12-11 08:00",
+   "fin": "2026-12-11 16:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Comunicado",
+     "titulo": "CUADRO DE DISTRIBUCION",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31475"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31474"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Comunicado",
+     "titulo": "BASES DEL CONCURSO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31473"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFIL",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31472"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31468"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31475",
+    "archivo": "pdf/2163.pdf",
+    "titulo": "CUADRO DE DISTRIBUCION"
+   },
+   "revisado_en": "2026-11-26T15:25:19.836Z"
+  },
+  {
+   "id": "2170",
+   "unidad": "GERENCIA GENERAL",
+   "distrito": "DISTRITO FISCAL DE MADRE DE DIOS",
+   "regimen": "CAS",
+   "codigo": "CONVOCATORIA CAS N° 197 - 2026",
+   "descripcion": "CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS DE SEIS (06) PERSONAS PARA EL DISTRITO FISCAL DE MADRE DE DIOS",
+   "publicacion": "2026-11-25",
+   "inicio": "2026-12-11 08:00",
+   "fin": "2026-12-11 16:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXOS DEL 1 AL 6",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31445"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "BASES DEL CONCURSO CAS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31443"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "CUADRO DE DISTRIBUCION DE PLAZAS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31441"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31440"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFIL DEL PUESTO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31439"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31441",
+    "archivo": "pdf/2170.pdf",
+    "titulo": "CUADRO DE DISTRIBUCION DE PLAZAS"
+   },
+   "revisado_en": "2026-11-25T23:16:40.697Z"
+  },
+  {
+   "id": "2175",
+   "unidad": "GERENCIA GENERAL",
+   "distrito": "DISTRITO FISCAL DE LA SELVA CENTRAL",
+   "regimen": "CAS",
+   "codigo": "CONVOCATORIA CAS N° 200 - 2026",
+   "descripcion": "CONTRATACION ADMINISTRATIVA DE SERVICIOS DE SIETE(07) PERSONAS PARA EL DISTRITO FISCAL DE SELVA CENTRAL",
+   "publicacion": "2026-11-25",
+   "inicio": "2026-12-11 08:00",
+   "fin": "2026-12-11 16:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Comunicado",
+     "titulo": "CUADRO DE DISTRIBUCION",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31465"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXOS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31444"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Comunicado",
+     "titulo": "BASES DEL CONCURSO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31442"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31437"
+    },
+    {
+     "fecha": "2026-11-25",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFILES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31436"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31465",
+    "archivo": "pdf/2175.pdf",
+    "titulo": "CUADRO DE DISTRIBUCION"
+   },
+   "revisado_en": "2026-11-26T15:26:10.732Z"
+  },
+  {
+   "id": "2174",
+   "unidad": "INSTITUTO DE MEDICINA LEGAL Y CIENCIAS FORENSES",
+   "distrito": "DIVISION MEDICO LEGAL COBERTURA NACIONAL",
+   "regimen": "CAS",
+   "codigo": "CONVOCATORIA CAS N° 199 - 2026",
+   "descripcion": "CONVOVATORIA PARA LA CONTRATACION ADMINISTRATIVA DE SERVICIOS DE SEIS (06) PERSONAS PARA EL INSTITUTO DE MEDICINALEGAL Y CIENCIAS FORENSES",
+   "publicacion": "2026-11-24",
+   "inicio": "2026-12-10 08:00",
+   "fin": "2026-12-10 16:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-11-24",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXO 01 AL 06- DECLARACION JURADA DEL POSTULANTE",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31410"
+    },
+    {
+     "fecha": "2026-11-24",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "PERFIL DE PUESTOS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31400"
+    },
+    {
+     "fecha": "2026-11-24",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZA",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31399"
+    },
+    {
+     "fecha": "2026-11-24",
+     "tipo": "Comunicado",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31398"
+    },
+    {
+     "fecha": "2026-11-24",
+     "tipo": "Comunicado",
+     "titulo": "BASES DEL CONCURSO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31397"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31399",
+    "archivo": "pdf/2174.pdf",
+    "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZA"
+   },
+   "revisado_en": "2026-11-24T23:30:23.255Z"
+  }
+ ]
+}
