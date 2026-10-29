@@ -1,0 +1,152 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-19T00:30:13.909Z",
+ "lista_leida": true,
+ "captcha": null,
+ "convocatorias": [
+  {
+   "id": "2173",
+   "unidad": "INSTITUTO DE MEDICINA LEGAL Y CIENCIAS FORENSES",
+   "distrito": "DIVISION MEDICO LEGAL COBERTURA NACIONAL",
+   "regimen": "CAS",
+   "codigo": "CONVOCATORIA CAS N° 198 - 2026",
+   "descripcion": "CONTRATACIÓN ADMINISTRATIVA DE SERVICIOS DE CUATRO (04) PERSONAS PARA LA U.E. 010",
+   "publicacion": "2026-12-15",
+   "inicio": "2026-12-30 08:00",
+   "fin": "2026-12-30 22:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-12-15",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFIL DE PUESTOS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31968"
+    },
+    {
+     "fecha": "2026-12-15",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZA",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31967"
+    },
+    {
+     "fecha": "2026-12-15",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31966"
+    },
+    {
+     "fecha": "2026-12-15",
+     "tipo": "Consideraciones Importantes",
+     "titulo": "BASES DEL CONCURSO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31965"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31967",
+    "archivo": "pdf/2173.pdf",
+    "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZA"
+   },
+   "revisado_en": "2026-12-16T16:34:31.550Z"
+  },
+  {
+   "id": "2182",
+   "unidad": "GERENCIA GENERAL",
+   "distrito": "DISTRITO FISCAL DE LIMA NOROESTE",
+   "regimen": "CAS",
+   "codigo": "CONVOCATORIA CAS N° 205 - 2026",
+   "descripcion": "CONTRATACION ADMINISTRATIVA DE SERVICIOS DE OCHO (08) PERSONAS PARA EL DISTRITO FISCAL DE LIMA NOROESTE",
+   "publicacion": "2026-12-04",
+   "inicio": "2026-12-21 08:00",
+   "fin": "2026-12-21 16:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Comunicado",
+     "titulo": "CUADRO DE DISTRIBUCION DE PLAZAS CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31783"
+    },
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFILES DEL PUESTO CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31782"
+    },
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31781"
+    },
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Comunicado",
+     "titulo": "BASES DEL CONCURSO CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31780"
+    },
+    {
+     "fecha": "2026-12-04",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXOS DEL 01 AL 06 CAS 205-2026",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31779"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31783",
+    "archivo": "pdf/2182.pdf",
+    "titulo": "CUADRO DE DISTRIBUCION DE PLAZAS CAS 205-2026"
+   },
+   "revisado_en": "2026-12-04T23:30:23.183Z"
+  },
+  {
+   "id": "2179",
+   "unidad": "GERENCIA ADMINISTRATIVA DE AMAZONAS",
+   "distrito": "DISTRITO FISCAL DE AMAZONAS",
+   "regimen": "DL.728 (Suplencia)",
+   "codigo": "CONCURSO PÚBLICO DE MÉRITOS 728 N° 66 - 2026",
+   "descripcion": "CONTRATACIÓN DE DOS (02) PERSONAS PARA EL DISTRITO FISCAL DE AMAZONAS , BAJO LOS ALCANCES DEL RÉGIMEN DEL DECRETO LEGISLATIVO N° 728",
+   "publicacion": "2026-12-02",
+   "inicio": "2026-12-18 08:00",
+   "fin": "2026-12-18 17:00",
+   "estado": "Vigente",
+   "anexos": [
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "ANEXOS A PRESENTAR",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31691"
+    },
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Cronograma de Actividades",
+     "titulo": "CRONOGRAMA DE ACTIVIDADES",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31690"
+    },
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Perfil Referencial y Requisitos",
+     "titulo": "PERFIL DEL PUESTO",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31689"
+    },
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31688"
+    },
+    {
+     "fecha": "2026-12-02",
+     "tipo": "Anexos del 1 al 6",
+     "titulo": "BASES DEL PROCESO DE SELECCIÓN",
+     "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31687"
+    }
+   ],
+   "cuadro": {
+    "url": "https://archivos.mpfn.gob.pe/convoca/anexo-archivo/i/31688",
+    "archivo": "pdf/2179.pdf",
+    "titulo": "CUADRO DE DISTRIBUCIÓN DE PLAZAS"
+   },
+   "revisado_en": "2026-12-03T11:30:23.873Z"
+  }
+ ]
+}
