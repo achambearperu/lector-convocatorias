@@ -1,0 +1,33 @@
+name: Prueba Empleos Peru
+on:
+  push:
+    branches: [prueba-empleosperu]
+    paths: ['.github/workflows/prueba-empleosperu.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probar acceso
+        run: |
+          UA='AChambearPeruBot/1.0 (+https://achambearperu.com; contacto@achambearperu.com)'
+          mkdir -p resultado
+          for u in "https://mtpe-candidatos.empleosperu.gob.pe/api/jobs?limit=5&offset=0" "https://www.getonbrd.com/api/v0/search/jobs?query=remoto&per_page=5"; do
+            curl -sS -m 60 -A "$UA" -o /tmp/r -w "%{http_code} %{time_total}s $u\n" "$u" >> resultado/codigos.txt || echo "FALLO $u" >> resultado/codigos.txt
+            echo "== $u" >> resultado/muestras.txt
+            head -c 1500 /tmp/r >> resultado/muestras.txt || true
+            echo >> resultado/muestras.txt
+            sleep 3
+          done
+          cat resultado/codigos.txt
+      - name: Guardar resultado
+        run: |
+          git config user.name "prueba-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add resultado
+          git commit -m "Resultado prueba Empleos Peru"
+          git push
